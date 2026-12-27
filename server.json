@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "here.step1/step1-vietnam-procedures",
+  "title": "Step1 — Vietnam Administrative Procedures & Post-2025 Localities",
+  "description": "Vietnam administrative procedures (18k+), 3,321 post-2025 communes, 6,610+ offices & 43k+ forms.",
+  "websiteUrl": "https://step1.here",
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.step1.here/mcp"
+    }
+  ]
+}
